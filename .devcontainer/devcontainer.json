@@ -1,0 +1,6 @@
+{
+  "name": "angad_kang_win26_cis285",
+  "build": {
+    "dockerfile": "../Dockerfile"
+  }
+}
